@@ -1,0 +1,1 @@
+print("Your welcome to the coolest adventures club in town.")
